@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Elite Lens Photography</title>
+
+<style>
+	*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#000;
+color:white;
+font-family:Poppins;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+background:black;
+position:fixed;
+width:100%;
+z-index:100;
+}
+
+.logo{
+font-family:Playfair Display;
+font-size:24px;
+letter-spacing:3px;
+}
+
+nav a{
+color:white;
+margin-left:30px;
+text-decoration:none;
+font-size:14px;
+}
+
+.hero{
+height:100vh;
+background:url("https://picsum.photos/1920/1080") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.overlay{
+text-align:center;
+background:rgba(0,0,0,0.5);
+padding:60px;
+animation:fade 2s;
+}
+
+.hero h1{
+font-size:70px;
+font-family:Playfair Display;
+}
+
+.hero button{
+margin-top:25px;
+padding:12px 35px;
+border:1px solid white;
+background:none;
+color:white;
+cursor:pointer;
+}
+
+.hero button:hover{
+background:white;
+color:black;
+}
+
+.portfolio{
+padding:120px 8%;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.image{
+overflow:hidden;
+}
+
+.image img{
+width:100%;
+transition:0.6s;
+}
+
+.image:hover img{
+transform:scale(1.15);
+}
+
+.services{
+padding:120px 8%;
+text-align:center;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+border:1px solid #333;
+padding:30px;
+transition:0.4s;
+}
+
+.card:hover{
+background:#111;
+}
+
+.booking{
+padding:120px 20%;
+text-align:center;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:12px;
+margin-top:30px;
+}
+
+input,select,textarea{
+padding:12px;
+background:#111;
+border:1px solid #333;
+color:white;
+}
+
+button{
+padding:12px;
+background:white;
+border:none;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:#000;
+border-top:1px solid #222;
+}
+
+@keyframes fade{
+0%{opacity:0;transform:translateY(30px);}
+100%{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+header{
+flex-direction:column;
+}
+
+}
+
+.city{
+
+padding:120px 8%;
+text-align:center;
+
+}
+
+.city-text{
+
+max-width:700px;
+margin:auto;
+margin-top:15px;
+color:#ccc;
+
+}
+
+.city-gallery{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+margin-top:40px;
+
+}
+
+.city-gallery img{
+
+width:100%;
+transition:0.5s;
+cursor:pointer;
+
+}
+
+.city-gallery img:hover{
+
+transform:scale(1.1);
+
+}
+</style>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">ELITE LENS</div>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#peterborough">Peterborough</a>
+<a href="#cambridge">Cambridge</a>
+<a href="#london">London</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#services">Services</a>
+<a href="#booking">Booking</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="overlay">
+
+<h1>Luxury Photography</h1>
+
+<p>Peterborough • Cambridge • London</p>
+
+<button onclick="scrollBooking()">BOOK SESSION</button>
+
+</div>
+
+</section>
+
+
+<section class="portfolio" id="portfolio">
+
+<h2>Portfolio</h2>
+
+<div class="gallery">
+
+<div class="image"><img src="https://picsum.photos/600/400?1"></div>
+<div class="image"><img src="https://picsum.photos/600/400?2"></div>
+<div class="image"><img src="https://picsum.photos/600/400?3"></div>
+<div class="image"><img src="https://picsum.photos/600/400?4"></div>
+<div class="image"><img src="https://picsum.photos/600/400?5"></div>
+<div class="image"><img src="https://picsum.photos/600/400?6"></div>
+
+</div>
+
+</section>
+
+<section class="city" id="peterborough">
+
+<h2>Peterborough Photography</h2>
+
+<p class="city-text">
+Professional wedding, portrait and event photography across Peterborough.
+Capturing beautiful moments in parks, historic streets and modern venues.
+</p>
+
+<div class="city-gallery">
+
+<img src="https://picsum.photos/600/400?random=11">
+<img src="https://picsum.photos/600/400?random=12">
+<img src="https://picsum.photos/600/400?random=13">
+
+</div>
+
+</section>
+
+<section class="city" id="cambridge">
+
+<h2>Cambridge Photography</h2>
+
+<p class="city-text">
+Creative photography sessions around Cambridge including colleges,
+riverside locations and elegant architecture.
+</p>
+
+<div class="city-gallery">
+
+<img src="https://picsum.photos/600/400?random=21">
+<img src="https://picsum.photos/600/400?random=22">
+<img src="https://picsum.photos/600/400?random=23">
+
+</div>
+
+</section>
+
+<section class="city" id="london">
+
+<h2>London Photography</h2>
+
+<p class="city-text">
+Luxury photography sessions across iconic London locations including
+city skyline, historic landmarks and modern venues.
+</p>
+
+<div class="city-gallery">
+
+<img src="https://picsum.photos/600/400?random=31">
+<img src="https://picsum.photos/600/400?random=32">
+<img src="https://picsum.photos/600/400?random=33">
+
+</div>
+
+</section>
+
+<section class="services" id="services">
+
+<h2>Services</h2>
+
+<div class="service-grid">
+
+<div class="card">
+<h3>Wedding Photography</h3>
+<p>Luxury wedding photography coverage.</p>
+</div>
+
+<div class="card">
+<h3>Event Photography</h3>
+<p>Professional event photography.</p>
+</div>
+
+<div class="card">
+<h3>Portrait Photography</h3>
+<p>Creative portrait sessions.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="booking" id="booking">
+
+<h2>Book a Session</h2>
+
+<form id="bookingForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Email" required>
+
+<select id="location">
+
+<option>Peterborough</option>
+<option>Cambridge</option>
+<option>London</option>
+
+</select>
+
+<input type="date" id="date">
+
+<textarea id="message" placeholder="Message"></textarea>
+
+<button type="submit">Send Booking</button>
+
+</form>
+
+<p id="response"></p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Elite Lens Photography</p>
+
+</footer>
+
+<script>
+	function scrollBooking(){
+
+document.getElementById("booking")
+.scrollIntoView({behavior:"smooth"});
+
+}
+
+document.getElementById("bookingForm")
+.addEventListener("submit",async function(e){
+
+e.preventDefault();
+
+const data={
+
+name:document.getElementById("name").value,
+email:document.getElementById("email").value,
+location:document.getElementById("location").value,
+date:document.getElementById("date").value,
+message:document.getElementById("message").value
+
+};
+
+const res=await fetch("/booking",{
+
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify(data)
+
+});
+
+const result=await res.json();
+
+document.getElementById("response").innerText=result.message;
+
+});
+</script>
+
+</body>
+</html>
